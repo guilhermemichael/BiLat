@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460">
+  <defs>
+    <clipPath id="left"><circle cx="157" cy="144" r="71"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8F4F2"/><stop offset="1" stop-color="#EEE7E3"/></linearGradient>
+  </defs>
+  <rect width="1280" height="460" rx="22" fill="url(#bg)"/>
+  <path d="M985 0 A295 295 0 0 0 1280 295V0Z" fill="#5D1E33" opacity=".09"/>
+  <circle cx="1270" cy="420" r="210" fill="#567F9C" opacity=".11"/>
+  <circle cx="157" cy="144" r="71" fill="#5D1E33"/>
+  <circle cx="252" cy="144" r="71" fill="#567F9C"/>
+  <circle cx="252" cy="144" r="71" fill="#5A4F68" clip-path="url(#left)"/>
+  <text x="365" y="192" font-size="132" font-family="Arial,sans-serif" font-weight="700" letter-spacing="-8" fill="#5D1E33">BiLat</text>
+  <text x="89" y="279" font-size="39" font-family="Georgia,serif" fill="#5D1E33">Plataforma Web SaaS Bilateral de Impacto Social</text>
+  <text x="89" y="327" font-size="39" font-family="Georgia,serif" fill="#5D1E33">e Conexão Pro Bono.</text>
+  <path d="M89 365H120" stroke="#567F9C" stroke-width="4"/>
+  <text x="135" y="372" font-size="19" font-family="Arial,sans-serif" fill="#5D1E33" letter-spacing=".6">ENGENHARIA DE SOFTWARE · UMC · PROJETO CONCEITUAL 2026</text>
+  <text x="89" y="419" font-size="21" font-family="Georgia,serif" fill="#567F9C">Conectando competências a oportunidades de impacto social.</text>
+</svg>

@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2080" height="930" viewBox="0 0 2080 930">
+  <rect width="100%" height="100%" fill="white" />
+  <path d="M1040,84 L1040,106 L450,106 L450,133" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M1040,84 L1040,106 L1300,106 L1300,133" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M1040,84 L1040,106 L1890,106 L1890,133" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M1040,84 L1040,106 L2060,106 L2060,410 L2045,410" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M450,293 L450,332" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M1300,293 L1300,332" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M450,512 L450,535 L140,535 L140,560" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M450,512 L450,535 L360,535 L360,560" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M450,512 L450,535 L580,535 L580,560" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M1300,512 L1300,535 L990,535 L990,560" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M1300,512 L1300,535 L1210,535 L1210,560" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M1300,512 L1300,535 L1430,535 L1430,560" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M450,512 L450,535 L780,535 L780,560" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <path d="M1300,512 L1300,535 L1630,535 L1630,560" fill="none" stroke="#64788F" stroke-width="2" stroke-linejoin="round" />
+  <g id="root" transform="translate(180,0)">
+    <rect x="730" y="26" width="260" height="58" rx="7" fill="#182b45" stroke="#182b45" stroke-width="1.6" />
+    <text x="860.0" y="62.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">BiLat</text>
+  </g>
+  <g id="loginV" transform="translate(0,0)">
+    <rect x="35" y="133" width="830" height="160" rx="7" fill="white" stroke="#8094AA" stroke-width="1.6" />
+    <path d="M42,133 H858 Q865,133 865,140 V177 H35 V140 Q35,133 42,133Z" fill="#DCEAF6" />
+    <path d="M35,177 H865" stroke="#8094AA" stroke-width="1.2" />
+    <text x="450.0" y="162.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Login — Voluntário</text>
+    <circle cx="49" cy="197" r="2.4" fill="#8094AA" />
+    <text x="59" y="203" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Cadastro e ativação de conta</text>
+    <circle cx="49" cy="222" r="2.4" fill="#8094AA" />
+    <text x="59" y="228" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Login por e-mail ou LinkedIn</text>
+    <circle cx="49" cy="247" r="2.4" fill="#8094AA" />
+    <text x="59" y="253" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Recuperação de senha</text>
+    <circle cx="49" cy="272" r="2.4" fill="#8094AA" />
+    <text x="59" y="278" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Primeiro acesso / onboarding</text>
+  </g>
+  <g id="loginI" transform="translate(180,0)">
+    <rect x="705" y="133" width="830" height="160" rx="7" fill="white" stroke="#8094AA" stroke-width="1.6" />
+    <path d="M712,133 H1528 Q1535,133 1535,140 V177 H705 V140 Q705,133 712,133Z" fill="#DCEAF6" />
+    <path d="M705,177 H1535" stroke="#8094AA" stroke-width="1.2" />
+    <text x="1120.0" y="162.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Login — Instituição</text>
+    <circle cx="719" cy="197" r="2.4" fill="#8094AA" />
+    <text x="729" y="203" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Cadastro institucional (CNPJ)</text>
+    <circle cx="719" cy="222" r="2.4" fill="#8094AA" />
+    <text x="729" y="228" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Login por e-mail e senha</text>
+    <circle cx="719" cy="247" r="2.4" fill="#8094AA" />
+    <text x="729" y="253" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Recuperação de credenciais</text>
+    <circle cx="719" cy="272" r="2.4" fill="#8094AA" />
+    <text x="729" y="278" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Primeiro acesso institucional</text>
+  </g>
+  <g id="public" transform="translate(360,0)">
+    <rect x="1375" y="133" width="310" height="135" rx="7" fill="white" stroke="#8A7354" stroke-width="1.6" />
+    <path d="M1382,133 H1678 Q1685,133 1685,140 V177 H1375 V140 Q1375,133 1382,133Z" fill="#F3EDE2" />
+    <path d="M1375,177 H1685" stroke="#8A7354" stroke-width="1.2" />
+    <text x="1530.0" y="162.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Verificação pública</text>
+    <circle cx="1389" cy="197" r="2.4" fill="#8094AA" />
+    <text x="1399" y="203" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Autenticidade do certificado</text>
+    <circle cx="1389" cy="222" r="2.4" fill="#8094AA" />
+    <text x="1399" y="228" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Consulta por código ou QR Code</text>
+    <circle cx="1389" cy="247" r="2.4" fill="#8094AA" />
+    <text x="1399" y="253" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Acesso sem login</text>
+  </g>
+  <g id="homeV" transform="translate(0,0)">
+    <rect x="35" y="332" width="830" height="180" rx="7" fill="white" stroke="#8094AA" stroke-width="1.6" />
+    <path d="M42,332 H858 Q865,332 865,339 V376 H35 V339 Q35,332 42,332Z" fill="#DCEAF6" />
+    <path d="M35,376 H865" stroke="#8094AA" stroke-width="1.2" />
+    <text x="450.0" y="361.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Home — Voluntário</text>
+    <circle cx="49" cy="396" r="2.4" fill="#8094AA" />
+    <text x="59" y="402" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Notificações e menu principal</text>
+    <circle cx="49" cy="421" r="2.4" fill="#8094AA" />
+    <text x="59" y="427" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Impact XP, nível e indicadores</text>
+    <circle cx="49" cy="446" r="2.4" fill="#8094AA" />
+    <text x="59" y="452" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Kanban resumido e disponibilidade de 15 dias</text>
+    <circle cx="49" cy="471" r="2.4" fill="#8094AA" />
+    <text x="59" y="477" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Recomendações com % de match e explorar missões</text>
+  </g>
+  <g id="homeI" transform="translate(180,0)">
+    <rect x="705" y="332" width="830" height="180" rx="7" fill="white" stroke="#8094AA" stroke-width="1.6" />
+    <path d="M712,332 H1528 Q1535,332 1535,339 V376 H705 V339 Q705,332 712,332Z" fill="#DCEAF6" />
+    <path d="M705,376 H1535" stroke="#8094AA" stroke-width="1.2" />
+    <text x="1120.0" y="361.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Home — Instituição</text>
+    <circle cx="719" cy="396" r="2.4" fill="#8094AA" />
+    <text x="729" y="402" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Menu principal e notificações</text>
+    <circle cx="719" cy="421" r="2.4" fill="#8094AA" />
+    <text x="729" y="427" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Foto de perfil e saudação</text>
+    <circle cx="719" cy="446" r="2.4" fill="#8094AA" />
+    <text x="729" y="452" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Nome Fantasia da instituição</text>
+  </g>
+  <g id="admin" transform="translate(360,0)">
+    <rect x="1375" y="332" width="310" height="156" rx="7" fill="white" stroke="#8A7354" stroke-width="1.6" />
+    <path d="M1382,332 H1678 Q1685,332 1685,339 V376 H1375 V339 Q1375,332 1382,332Z" fill="#F3EDE2" />
+    <path d="M1375,376 H1685" stroke="#8A7354" stroke-width="1.2" />
+    <text x="1530.0" y="361.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Administração / moderação</text>
+    <circle cx="1389" cy="396" r="2.4" fill="#8094AA" />
+    <text x="1399" y="402" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Moderar usuários e missões</text>
+    <circle cx="1389" cy="421" r="2.4" fill="#8094AA" />
+    <text x="1399" y="427" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Auditar certificados e</text>
+    <text x="1401" y="452" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">transações</text>
+  </g>
+  <g id="missV" transform="translate(0,0)">
+    <rect x="35" y="560" width="210" height="325" rx="7" fill="white" stroke="#8094AA" stroke-width="1.6" />
+    <path d="M42,560 H238 Q245,560 245,567 V604 H35 V567 Q35,560 42,560Z" fill="#DCEAF6" />
+    <path d="M35,604 H245" stroke="#8094AA" stroke-width="1.2" />
+    <text x="140.0" y="589.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Missões</text>
+    <circle cx="49" cy="624" r="2.4" fill="#8094AA" />
+    <text x="59" y="630" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Pesquisa e filtros</text>
+    <circle cx="49" cy="649" r="2.4" fill="#8094AA" />
+    <text x="59" y="655" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Catálogo de missões</text>
+    <circle cx="49" cy="674" r="2.4" fill="#8094AA" />
+    <text x="59" y="680" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Detalhamento</text>
+    <circle cx="49" cy="699" r="2.4" fill="#8094AA" />
+    <text x="59" y="705" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Candidatura e</text>
+    <text x="61" y="730" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Termo de Adesão</text>
+    <circle cx="49" cy="749" r="2.4" fill="#8094AA" />
+    <text x="59" y="755" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Minhas missões</text>
+    <circle cx="49" cy="774" r="2.4" fill="#8094AA" />
+    <text x="59" y="780" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Kanban da missão</text>
+    <circle cx="49" cy="799" r="2.4" fill="#8094AA" />
+    <text x="59" y="805" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Evidências</text>
+  </g>
+  <g id="perfilV" transform="translate(0,0)">
+    <rect x="255" y="560" width="210" height="325" rx="7" fill="white" stroke="#8094AA" stroke-width="1.6" />
+    <path d="M262,560 H458 Q465,560 465,567 V604 H255 V567 Q255,560 262,560Z" fill="#DCEAF6" />
+    <path d="M255,604 H465" stroke="#8094AA" stroke-width="1.2" />
+    <text x="360.0" y="589.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Perfil</text>
+    <circle cx="269" cy="624" r="2.4" fill="#8094AA" />
+    <text x="279" y="630" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Dados cadastrais</text>
+    <circle cx="269" cy="649" r="2.4" fill="#8094AA" />
+    <text x="279" y="655" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Competências e</text>
+    <text x="281" y="680" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">disponibilidade</text>
+    <circle cx="269" cy="699" r="2.4" fill="#8094AA" />
+    <text x="279" y="705" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Portfólio</text>
+    <circle cx="269" cy="724" r="2.4" fill="#8094AA" />
+    <text x="279" y="730" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Documentos e</text>
+    <text x="281" y="755" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">pendências</text>
+    <circle cx="269" cy="774" r="2.4" fill="#8094AA" />
+    <text x="279" y="780" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Certificados e LinkedIn</text>
+    <circle cx="269" cy="799" r="2.4" fill="#8094AA" />
+    <text x="279" y="805" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Histórico de horas</text>
+    <circle cx="269" cy="824" r="2.4" fill="#8094AA" />
+    <text x="279" y="830" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Avaliações</text>
+  </g>
+  <g id="recomp" transform="translate(0,0)">
+    <rect x="475" y="560" width="210" height="325" rx="7" fill="white" stroke="#8094AA" stroke-width="1.6" />
+    <path d="M482,560 H678 Q685,560 685,567 V604 H475 V567 Q475,560 482,560Z" fill="#DCEAF6" />
+    <path d="M475,604 H685" stroke="#8094AA" stroke-width="1.2" />
+    <text x="580.0" y="589.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Recompensas</text>
+    <circle cx="489" cy="624" r="2.4" fill="#8094AA" />
+    <text x="499" y="630" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Ressarcimentos</text>
+    <circle cx="489" cy="649" r="2.4" fill="#8094AA" />
+    <text x="499" y="655" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Saldo e solicitações</text>
+    <circle cx="489" cy="674" r="2.4" fill="#8094AA" />
+    <text x="499" y="680" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Formas de recebimento</text>
+    <circle cx="489" cy="699" r="2.4" fill="#8094AA" />
+    <text x="499" y="705" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Resgate de reembolso</text>
+    <circle cx="489" cy="724" r="2.4" fill="#8094AA" />
+    <text x="499" y="730" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Histórico financeiro</text>
+    <circle cx="489" cy="749" r="2.4" fill="#8094AA" />
+    <text x="499" y="755" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Histórico de XP</text>
+    <circle cx="489" cy="774" r="2.4" fill="#8094AA" />
+    <text x="499" y="780" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Pesquisa e filtros</text>
+    <circle cx="489" cy="799" r="2.4" fill="#8094AA" />
+    <text x="499" y="805" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Resgate de XP</text>
+  </g>
+  <g id="missI" transform="translate(180,0)">
+    <rect x="705" y="560" width="210" height="325" rx="7" fill="white" stroke="#8094AA" stroke-width="1.6" />
+    <path d="M712,560 H908 Q915,560 915,567 V604 H705 V567 Q705,560 712,560Z" fill="#DCEAF6" />
+    <path d="M705,604 H915" stroke="#8094AA" stroke-width="1.2" />
+    <text x="810.0" y="589.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Missões</text>
+    <circle cx="719" cy="624" r="2.4" fill="#8094AA" />
+    <text x="729" y="630" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Cadastro de missões</text>
+    <circle cx="719" cy="649" r="2.4" fill="#8094AA" />
+    <text x="729" y="655" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Gestão e rastreio</text>
+    <text x="731" y="680" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">de missões</text>
+    <circle cx="719" cy="699" r="2.4" fill="#8094AA" />
+    <text x="729" y="705" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Candidaturas e termos</text>
+    <circle cx="719" cy="724" r="2.4" fill="#8094AA" />
+    <text x="729" y="730" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Kanban institucional</text>
+    <circle cx="719" cy="749" r="2.4" fill="#8094AA" />
+    <text x="729" y="755" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Validação de entregas</text>
+    <circle cx="719" cy="774" r="2.4" fill="#8094AA" />
+    <text x="729" y="780" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Conclusão</text>
+  </g>
+  <g id="perfilI" transform="translate(180,0)">
+    <rect x="925" y="560" width="210" height="325" rx="7" fill="white" stroke="#8094AA" stroke-width="1.6" />
+    <path d="M932,560 H1128 Q1135,560 1135,567 V604 H925 V567 Q925,560 932,560Z" fill="#DCEAF6" />
+    <path d="M925,604 H1135" stroke="#8094AA" stroke-width="1.2" />
+    <text x="1030.0" y="589.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Perfil</text>
+    <circle cx="939" cy="624" r="2.4" fill="#8094AA" />
+    <text x="949" y="630" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Dados institucionais</text>
+    <circle cx="939" cy="649" r="2.4" fill="#8094AA" />
+    <text x="949" y="655" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Logo e Nome Fantasia</text>
+    <circle cx="939" cy="674" r="2.4" fill="#8094AA" />
+    <text x="949" y="680" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Documentos e termos</text>
+    <circle cx="939" cy="699" r="2.4" fill="#8094AA" />
+    <text x="949" y="705" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Certificados de</text>
+    <text x="951" y="730" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">projetos</text>
+    <circle cx="939" cy="749" r="2.4" fill="#8094AA" />
+    <text x="949" y="755" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Avaliações recebidas</text>
+    <circle cx="939" cy="774" r="2.4" fill="#8094AA" />
+    <text x="949" y="780" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Avaliar voluntário</text>
+  </g>
+  <g id="custos" transform="translate(180,0)">
+    <rect x="1145" y="560" width="210" height="325" rx="7" fill="white" stroke="#8094AA" stroke-width="1.6" />
+    <path d="M1152,560 H1348 Q1355,560 1355,567 V604 H1145 V567 Q1145,560 1152,560Z" fill="#DCEAF6" />
+    <path d="M1145,604 H1355" stroke="#8094AA" stroke-width="1.2" />
+    <text x="1250.0" y="589.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Custos</text>
+    <circle cx="1159" cy="624" r="2.4" fill="#8094AA" />
+    <text x="1169" y="630" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Despesas por data</text>
+    <circle cx="1159" cy="649" r="2.4" fill="#8094AA" />
+    <text x="1169" y="655" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Custos por projeto</text>
+    <circle cx="1159" cy="674" r="2.4" fill="#8094AA" />
+    <text x="1169" y="680" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Repasses por</text>
+    <text x="1171" y="705" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">voluntário</text>
+    <circle cx="1159" cy="724" r="2.4" fill="#8094AA" />
+    <text x="1169" y="730" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Boletos e reembolsos</text>
+    <circle cx="1159" cy="749" r="2.4" fill="#8094AA" />
+    <text x="1169" y="755" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Pendências financeiras</text>
+    <circle cx="1159" cy="774" r="2.4" fill="#8094AA" />
+    <text x="1169" y="780" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">Histórico de</text>
+    <text x="1171" y="805" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249" text-anchor="start">transações</text>
+  </g>
+  <g id="logoutV">
+    <rect x="695" y="560" width="170" height="99" rx="7" fill="white" stroke="#8094AA" stroke-width="1.6" />
+    <path d="M702,560 H858 Q865,560 865,567 V604 H695 V567 Q695,560 702,560Z" fill="#DCEAF6" />
+    <path d="M695,604 H865" stroke="#8094AA" stroke-width="1.2" />
+    <text x="780.0" y="589" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Logout (Sair)</text>
+    <circle cx="709" cy="624" r="2.4" fill="#8094AA" />
+    <text x="719" y="630" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249">Encerrar sessão</text>
+  </g>
+  <g id="logoutI">
+    <rect x="1545" y="560" width="170" height="99" rx="7" fill="white" stroke="#8094AA" stroke-width="1.6" />
+    <path d="M1552,560 H1708 Q1715,560 1715,567 V604 H1545 V567 Q1545,560 1552,560Z" fill="#DCEAF6" />
+    <path d="M1545,604 H1715" stroke="#8094AA" stroke-width="1.2" />
+    <text x="1630.0" y="589" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#182b45" text-anchor="middle">Logout (Sair)</text>
+    <circle cx="1559" cy="624" r="2.4" fill="#8094AA" />
+    <text x="1569" y="630" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#223249">Encerrar sessão</text>
+  </g>
+</svg>
